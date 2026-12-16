@@ -1,0 +1,9 @@
+| Lần | Thay đổi so với dữ liệu gốc | Dự đoán | Kết quả thật | Giải thích |
+|---|---|---|---|---|
+| 1 | Không đổi | Gửi được: ô trống duy nhất là thư điện tử và ô ghi chú, không bắt buộc | Không cần điền vào nội dụng này vì không có sự bắt buộc | Không có thuộc tính request như mấy thằng khác và ô ghi chú cũng vậy |
+| 2 | Số điện thoại `0905 111 222` | Chỉ gõ được dữ liệu số vì bó buộc bởi thuộc tính pattern và yêu cầu cần nhập  | Đúng như dự đoán | Nếu không phải là số hay số 0 bắt đầu thì hiện ra bảng thông báo "Please match the requested format" |
+| 3 | Thư điện tử `nam.mac` | Không cần điền thì có thể bỏ qua và không hiện lỗi. Nếu điền mà không có "@" sẽ báo lỗi và bắt buộc phải nhập để sửa lỗi hoặc xoá hết | Đúng như dự đoán | Vì thuộc tính email thì bắt buộc nhập dự liệu phải có @ nếu không có thì báo lỗi "Please include an "@" in the email address. "..." is missing an '@" |
+| 4 | Số ghế 5 | Không chọn được ghế 5 và phải bắt buộc chọn | Đúng như dự đoán | Vì thuộc tính m=1 và max=4 nên không thể chọn được chỉ giới hạn từ 1 đến 4 và bắt buộc chọn|
+| 5 | Họ tên trống và số ghế 0 | Thì có cảnh báo lỗi của họ tên trống và không thể chuyển sang được số ghế 0 | Đúng như dự đoán | Và có hiện thông báo ở tên bị trông là "Please fill out this field" |
+| 6 | Không chọn điểm đón | Sẽ hiện ra thông báo bắt buộc chọn 1 trong 2 điểm | Đúng như dự đoán | Sẽ hiên ra thông báo nếu không điền 1 trong 2 là "Please select one of these options |
+| 7 | Dán cả nội dung `ghi-chu-150-ky-tu.txt` vào ghi chú | Nếu vượt quá sẽ hiện những chữ có từ có trước và có thể bỏ chống vì không bắt buộc | "Mang theo một thùng sách và một chiếc quạt nhỏ, nhờ nhà xe xếp giúp vào khoang hành lý phía sau. Đến" | Vì hiện ra những từ trước đó nên đã bỏ qua các từ khác ở phía sau và không bắt buộc ghi vì không có thuôc tính "requested" |
